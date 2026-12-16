@@ -1,0 +1,75 @@
+{
+  "appTitle": "নোটিশ ১০১",
+  "notices": {
+    "title": "বিজ্ঞপ্তি",
+    "markAllRead": "সব পঠিত করুন",
+    "unreadBadge": "{}টি অপঠিত",
+    "newLabel": "নতুন",
+    "filters": {
+      "all": "সবগুলো",
+      "unread": "অপঠিত"
+    },
+    "category": {
+      "exams": "পরীক্ষা",
+      "classes": "ক্লাস",
+      "general": "সাধারণ"
+    },
+    "empty": {
+      "noNoticesTitle": "এখনো কোনো বিজ্ঞপ্তি নেই",
+      "noNoticesSubtitle": "আপনার স্কুলের নতুন বিজ্ঞপ্তি এখানে দেখা যাবে",
+      "allCaughtUpTitle": "আপনি সব পড়ে ফেলেছেন",
+      "allCaughtUpSubtitle": "সব বিজ্ঞপ্তি পঠিত হয়েছে",
+      "categoryEmptyTitle": "এই বিভাগে কোনো বিজ্ঞপ্তি নেই",
+      "categoryEmptySubtitle": "সব বিভাগে ফিরে গিয়ে দেখুন",
+      "showAll": "সব দেখুন"
+    },
+    "error": {
+      "title": "বিজ্ঞপ্তি লোড করা যায়নি",
+      "subtitle": "আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+      "retry": "আবার চেষ্টা"
+    },
+    "feedback": {
+      "markReadFailed": "পঠিত হিসেবে সংরক্ষণ করা যায়নি",
+      "markUnreadFailed": "অপঠিত হিসেবে সংরক্ষণ করা যায়নি",
+      "markAllReadFailed": "সবগুলো পঠিত করা যায়নি",
+      "markedRead": "পঠিত হিসেবে চিহ্নিত হয়েছে",
+      "markedUnread": "অপঠিত হিসেবে চিহ্নিত হয়েছে",
+      "retry": "পুনরায় চেষ্টা",
+      "undo": "পূর্বাবস্থায়",
+      "attachmentUnavailable": "সংযুক্তি লিংক খোলা যায়নি"
+    },
+    "swipe": {
+      "markRead": "পঠিত করুন",
+      "markUnread": "অপঠিত করুন"
+    },
+    "accessibility": {
+      "unreadNotice": "অপঠিত বিজ্ঞপ্তি",
+      "readNotice": "পঠিত বিজ্ঞপ্তি",
+      "expandHint": "বিস্তারিত দেখতে ট্যাপ করুন",
+      "collapseHint": "সংকুচিত করতে ট্যাপ করুন",
+      "unreadCount": "{}টি অপঠিত বিজ্ঞপ্তি",
+      "switchLanguage": "ভাষা পরিবর্তন করুন",
+      "toggleTheme": "লাইট বা ডার্ক থিম পরিবর্তন করুন",
+      "openDebug": "মক এপিআই ডিবাগ কন্ট্রোল খুলুন"
+    },
+    "time": {
+      "am": "সকাল",
+      "pm": "বিকাল"
+    },
+    "debug": {
+      "title": "মক এপিআই ডিবাগ",
+      "subtitle": "সব স্টেট ও রোলব্যাক যাচাইয়ের নির্ধারিত কন্ট্রোল",
+      "delayLabel": "মক ফেচ বিলম্ব",
+      "delay5s": "৫ সেঃ (স্পেক)",
+      "delay500ms": "০.৫ সেঃ (দ্রুত)",
+      "failNextLoad": "পরের লোড একবার ব্যর্থ করুন",
+      "failNextLoadHint": "পরের ফেচ ত্রুটি দেখাবে, এরপর রিসেট হবে",
+      "failNextSave": "পরের সেভ একবার ব্যর্থ করুন",
+      "failNextSaveHint": "পরের পঠিত/সব পঠিত ব্যর্থ হয়ে রোলব্যাক হবে",
+      "simulateEmpty": "খালি তালিকা অনুকরণ করুন",
+      "simulateEmptyHint": "GET /notices খালি তালিকা ফেরত দেবে",
+      "reloadNow": "পুনরায় লোড করুন",
+      "resetReadState": "পঠিত অবস্থা রিসেট করুন"
+    }
+  }
+}

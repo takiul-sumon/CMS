@@ -1,0 +1,75 @@
+{
+  "appTitle": "Notice 101",
+  "notices": {
+    "title": "Notices",
+    "markAllRead": "Mark all read",
+    "unreadBadge": "{} unread",
+    "newLabel": "New",
+    "filters": {
+      "all": "All",
+      "unread": "Unread"
+    },
+    "category": {
+      "exams": "Exams",
+      "classes": "Classes",
+      "general": "General"
+    },
+    "empty": {
+      "noNoticesTitle": "No notices yet",
+      "noNoticesSubtitle": "New notices from your school show up here",
+      "allCaughtUpTitle": "You're all caught up",
+      "allCaughtUpSubtitle": "All notices have been read",
+      "categoryEmptyTitle": "No notices in this category",
+      "categoryEmptySubtitle": "Try switching back to all categories",
+      "showAll": "Show all"
+    },
+    "error": {
+      "title": "Couldn't load notices",
+      "subtitle": "Check your connection and try again.",
+      "retry": "Retry"
+    },
+    "feedback": {
+      "markReadFailed": "Couldn't mark as read",
+      "markUnreadFailed": "Couldn't mark as unread",
+      "markAllReadFailed": "Couldn't mark all as read",
+      "markedRead": "Marked as read",
+      "markedUnread": "Marked as unread",
+      "retry": "RETRY",
+      "undo": "UNDO",
+      "attachmentUnavailable": "Couldn't open attachment link"
+    },
+    "swipe": {
+      "markRead": "Mark read",
+      "markUnread": "Mark unread"
+    },
+    "accessibility": {
+      "unreadNotice": "Unread notice",
+      "readNotice": "Read notice",
+      "expandHint": "Tap to expand",
+      "collapseHint": "Tap to collapse",
+      "unreadCount": "{} unread notices",
+      "switchLanguage": "Switch language",
+      "toggleTheme": "Toggle light or dark theme",
+      "openDebug": "Open mock API debug controls"
+    },
+    "time": {
+      "am": "AM",
+      "pm": "PM"
+    },
+    "debug": {
+      "title": "Mock API Debug",
+      "subtitle": "Deterministic controls to verify every state and rollback",
+      "delayLabel": "Mock fetch delay",
+      "delay5s": "5s (Spec)",
+      "delay500ms": "0.5s (Fast)",
+      "failNextLoad": "Fail next load once",
+      "failNextLoadHint": "Next fetch throws an error, then resets",
+      "failNextSave": "Fail next save once",
+      "failNextSaveHint": "Next mark-read or mark-all fails and rolls back",
+      "simulateEmpty": "Simulate empty response",
+      "simulateEmptyHint": "GET /notices returns an empty list",
+      "reloadNow": "Reload notices",
+      "resetReadState": "Reset read state"
+    }
+  }
+}
